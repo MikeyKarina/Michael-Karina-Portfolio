@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080a12">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Michael Karina - Creative Developer & Digital Designer">
+    <title>Michael Karina | Creative Developer & Digital Designer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Space Grotesk'>MK</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.301.0/lucide.min.js"></script>
+    
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.0.0-beta.7/dist/lenis.min.js"></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- CINEMATIC INTRO / PRELOADER -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="mk-monogram">
+                <span class="mk-initial">M</span>
+                <span class="mk-initial">K</span>
+            </div>
+            <h1 class="preloader-title">MICHAEL KARINA</h1>
+            <div class="loading-container">
+                <div class="loading-bar">
+                    <div class="loading-fill"></div>
+                </div>
+                <div class="loading-percentage">
+                    <span class="percent-number">0</span>%
+                </div>
+            </div>
+            <p class="loading-text">INITIALIZING CREATIVE EXPERIENCE</p>
+        </div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">MK</a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <div class="scroll-progress">
+                    <div class="progress-bar"></div>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+            <div class="nav-indicator" id="navIndicator"></div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-canvas" id="threeCanvas"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hero-line">CREATIVE DEVELOPER</span>
+                    <span class="hero-line">&amp; DIGITAL DESIGNER</span>
+                    <span class="hero-name">
+                        MICHAEL<br>
+                        <span class="name-highlight">KARINA.</span>
+                    </span>
+                </h1>
+                <p class="hero-description">
+                    Building digital experiences through design, technology, and creativity.
+                </p>
+                
+                <div class="hero-location">
+                    <span class="location-icon">📍</span>
+                    <span>Based in Kenya</span>
+                </div>
+                
+                <div class="hero-availability">
+                    <span class="availability-indicator"></span>
+                    <span>Available for new projects</span>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#work" class="btn btn-primary">Explore My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+                </div>
+            </div>
+            
+            <div class="hero-profile">
+                <div class="profile-wrapper">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=1000&h=1200&fit=crop&crop=faces&auto=format&q=90" 
+                         alt="Michael Karina - Creative Developer & Digital Designer" 
+                         class="profile-image"
+                         loading="lazy">
+                    <div class="profile-glow"></div>
+                </div>
+                <div class="profile-info">
+                    <h3 class="profile-name">Michael Karina</h3>
+                    <p class="profile-title">Creative Developer & Digital Designer</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-indicators">
+            <div class="scroll-indicator">
+                <div class="indicator-line"></div>
+                <span class="indicator-text">Scroll</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="tech-marquee" aria-label="Creative technology stack"><div class="marquee-track"><span>WEB DEVELOPMENT</span><b>✳</b><span>UI / UX DESIGN</span><b>✳</b><span>3D VISUALIZATION</span><b>✳</b><span>DIGITAL MEDIA</span><b>✳</b><span>CREATIVE CODING</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>UI / UX DESIGN</span><b>✳</b><span>3D VISUALIZATION</span><b>✳</b><span>DIGITAL MEDIA</span><b>✳</b></div></div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="section-background"></div>
+        <div class="section-grid"></div>
+
+        <div class="section-container">
+            <div class="about-layout">
+                <div class="about-image-container">
+                    <div class="about-profile-mask">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=1000&h=1200&fit=crop&crop=faces&auto=format&q=90"
+                             alt="Michael Karina - Creative Developer & Digital Designer"
+                             class="about-profile-image"
+                             loading="lazy">
+                        <div class="about-profile-glow"></div>
+                    </div>
+                    <div class="about-decorative-line"></div>
+                </div>
+
+                <div class="about-content">
+                    <h2 class="section-title">
+                        <span class="title-line">THE CREATIVE MIND</span>
+                        <span class="title-line">BEHIND THE CODE.</span>
+                    </h2>
+
+                    <div class="about-biography">
+                        <p class="bio-intro">I am Michael Karina, a creative developer and digital designer with a passion for building, designing, and experimenting with digital experiences.</p>
+
+                        <p class="bio-paragraph">My interests span web development, graphic design, digital media, and 3D modelling. I enjoy transforming ideas into practical digital solutions, combining visual creativity with technical thinking.</p>
+
+                        <p class="bio-paragraph">I am continuously learning, building projects, and exploring ways to bring technology and creativity together.</p>
+                    </div>
+
+                    <div class="about-metadata">
+                        <div class="metadata-item">
+                            <span class="metadata-label">LOCATION</span>
+                            <span class="metadata-value">Nairobi, Kenya</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">CREATIVE ID</span>
+                            <span class="metadata-value">Multidisciplinary</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">STATUS</span>
+                            <span class="metadata-value">Open to New Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+        <div class="section-background skills-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">MY CREATIVE</span>
+                <span class="title-line">TOOLKIT.</span>
+            </h2>
+
+            <div class="skills-categories">
+                <div class="skill-category" data-category="development">
+                    <h3 class="category-title">DEVELOPMENT</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="HTML5">
+                            <div class="skill-icon"><span class="code-bracket">&lt;&gt;</span></div>
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <div class="skill-item" data-skill="CSS3">
+                            <div class="skill-icon"><span class="code-bracket">.</span></div>
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <div class="skill-item" data-skill="JavaScript">
+                            <div class="skill-icon"><span class="code-bracket">JS</span></div>
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-item" data-skill="PHP">
+                            <div class="skill-icon"><span class="code-bracket">?&gt;</span></div>
+                            <span class="skill-name">PHP</span>
+                        </div>
+                        <div class="skill-item" data-skill="Python">
+                            <div class="skill-icon"><span class="code-bracket">py</span></div>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item" data-skill="C#">
+                            <div class="skill-icon"><span class="code-bracket">C#</span></div>
+                            <span class="skill-name">C#</span>
+                        </div>
+                        <div class="skill-item" data-skill="SQL">
+                            <div class="skill-icon"><span class="code-bracket">SQL</span></div>
+                            <span class="skill-name">SQL</span>
+                        </div>
+                        <div class="skill-item" data-skill="WordPress">
+                            <div class="skill-icon"><span class="code-bracket">WP</span></div>
+                            <span class="skill-name">WordPress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-category="design">
+                    <h3 class="category-title">GRAPHIC DESIGN</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="Photoshop">
+                            <div class="skill-icon"><span class="design-icon">🎨</span></div>
+                            <span class="skill-name">Photoshop</span>
+                        </div>
+                        <div class="skill-item" data-skill="Logo Design">
+                            <div class="skill-icon"><span class="design-icon">🔷</span></div>
+                            <span class="skill-name">Logo Design</span>
+                        </div>
+                        <div class="skill-item" data-skill="Branding">
+                            <div class="skill-icon"><span class="design-icon">🅿️</span></div>
+                            <span class="skill-name">Branding</span>
+                        </div>
+                        <div class="skill-item" data-skill="Posters">
+                            <div class="skill-icon"><span class="design-icon">🖼️</span></div>
+                            <span class="skill-name">Posters</span>
+                        </div>
+                        <div class="skill-item" data-skill="Thumbnails">
+                            <div class="skill-icon"><span class="design-icon">📽️</span></div>
+                            <span class="skill-name">Thumbnails</span>
+                        </div>
+                        <div class="skill-item" data-skill="Visual Composition">
+                            <div class="skill-icon"><span class="design-icon">⚡</span></div>
+                            <span class="skill-name">Visual Composition</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-category="media">
+                    <h3 class="category-title">DIGITAL MEDIA</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="Premiere Pro">
+                            <div class="skill-icon"><span class="media-icon">🎬</span></div>
+                            <span class="skill-name">Premiere Pro</span>
+                        </div>
+                        <div class="skill-item" data-skill="After Effects">
+                            <div class="skill-icon"><span class="media-icon">✨</span></div>
+                            <span class="skill-name">After Effects</span>
+                        </div>
+                        <div class="skill-item" data-skill="Video Editing">
+                            <div class="skill-icon"><span class="media-icon">⏱️</span></div>
+                            <span class="skill-name">Video Editing</span>
+                        </div>
+                        <div class="skill-item" data-skill="Content Production">
+                            <div class="skill-icon"><span class="media-icon">📹</span></div>
+                            <span class="skill-name">Content Production</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-category="3d">
+                    <h3 class="category-title">CREATIVE TECHNOLOGY</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="SelfCAD">
+                            <div class="skill-icon"><span class="tech-icon">🔺</span></div>
+                            <span class="skill-name">SelfCAD</span>
+                        </div>
+                        <div class="skill-item" data-skill="3D Modelling">
+                            <div class="skill-icon"><span class="tech-icon">🔶</span></div>
+                            <span class="skill-name">3D Modelling</span>
+                        </div>
+                        <div class="skill-item" data-skill="Product Visualization">
+                            <div class="skill-icon"><span class="tech-icon">🏭</span></div>
+                            <span class="skill-name">Product Visualization</span>
+                        </div>
+                        <div class="skill-item" data-skill="UI/UX Concepts">
+                            <div class="skill-icon"><span class="tech-icon">📐</span></div>
+                            <span class="skill-name">UI/UX Concepts</span>
+                        </div>
+                        <div class="skill-item" data-skill="Creative Experiments">
+                            <div class="skill-icon"><span class="tech-icon">🧪</span></div>
+                            <span class="skill-name">Creative Experiments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-nav">
+                <button class="category-btn active" data-category="all">ALL</button>
+                <button class="category-btn" data-category="development">DEVELOPMENT</button>
+                <button class="category-btn" data-category="design">DESIGN</button>
+                <button class="category-btn" data-category="media">MEDIA</button>
+                <button class="category-btn" data-category="3d">3D</button>
+            </div>
+        </div>
+
+        <!-- Central 3D object for skills visualization -->
+        <div class="skills-3d-container">
+            <div class="skills-3d-canvas" id="skillsCanvas"></div>
+            <div class="skills-center-object" id="skillsObject"></div>
+        </div>
+    </section>
+
+    <section class="insights-section" aria-labelledby="insightsTitle"><div class="section-container"><div class="insights-heading"><div><span class="eyebrow">THE CREATIVE TOOLKIT</span><h2 class="section-title" id="insightsTitle">A MULTIDISCIPLINARY<br><span class="muted-title">WAY OF THINKING.</span></h2><p class="section-description">A visual snapshot of the disciplines that shape my work — from development to visual storytelling.</p></div><div class="insight-stamp"><i data-lucide="layers"></i><span>ONE CREATIVE<br>WORKFLOW</span></div></div><div class="insights-grid"><article class="insight-card chart-card"><div class="insight-card-top"><span>CREATIVE DISCIPLINES</span><i data-lucide="chart-no-axes-combined"></i></div><div class="discipline-chart"><div class="chart-row"><span>Web development</span><div class="chart-track"><i style="--bar:92%"></i></div><b>Core</b></div><div class="chart-row"><span>Graphic design</span><div class="chart-track"><i style="--bar:84%"></i></div><b>Core</b></div><div class="chart-row"><span>Digital media</span><div class="chart-track"><i style="--bar:78%"></i></div><b>Focus</b></div><div class="chart-row"><span>3D &amp; creative tech</span><div class="chart-track"><i style="--bar:70%"></i></div><b>Explore</b></div></div><p class="chart-note">Discipline emphasis · qualitative portfolio overview, not measured proficiency scores.</p></article><article class="insight-card orbit-card"><div class="insight-card-top"><span>HOW I CONNECT IDEAS</span><i data-lucide="orbit"></i></div><div class="orbit-visual"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-core">MK</div><span class="orbit-node node-one">CODE</span><span class="orbit-node node-two">DESIGN</span><span class="orbit-node node-three">MEDIA</span><span class="orbit-node node-four">3D</span></div><p class="orbit-caption">Technology meets imagination.</p></article></div></div></section>
+
+    <!-- SELECTED WORK SECTION -->
+    <section id="work" class="work-section">
+        <div class="section-background work-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">SELECTED WORK.</span>
+                <span class="title-line">BUILT WITH PURPOSE.</span>
+            </h2>
+
+            <p class="section-subtitle">
+                "An exploration of websites, digital solutions, visual communication, and creative technology."
+            </p>
+
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="project-filter-btn active" data-filter="all">All Projects</button>
+                <button class="project-filter-btn" data-filter="web">Web Development</button>
+                <button class="project-filter-btn" data-filter="design">Graphic Design</button>
+                <button class="project-filter-btn" data-filter="media">Digital Media</button>
+                <button class="project-filter-btn" data-filter="3d">3D / Experimental</button>
+            </div>
+
+            <!-- Featured Project -->
+            <div class="featured-project" data-category="web">
+                <div class="project-number">#01</div>
+                <div class="project-layout">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1542831371-d5355c3f9a3c?w=800&h=600&fit=crop&q=80"
+                             alt="Signature Mabati Website Project"
+                             class="project-image"
+                             loading="lazy">
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">SIGNATURE MABATI</h3>
+                        <p class="project-description">Business website development, WordPress, responsive design, website presentation, and optimization.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">WordPress</span>
+                            <span class="tech-tag">Responsive</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid Projects -->
+            <div class="projects-grid">
+                <!-- Church Digital Assets Platform -->
+                <div class="project-card" data-category="web">
+                    <div class="project-number">#02</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop&q=80"
+                                 alt="Church Digital Assets Platform Concept"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">CHURCH DIGITAL ASSETS PLATFORM</h4>
+                        <p class="project-card-description">Database-driven application concept with asset management and role-based functionality.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">Web Dev</span>
+                            <span class="meta-tech">PHP • SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Radio Listener Experience -->
+                <div class="project-card" data-category="web">
+                    <div class="project-number">#03</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop&q=80"
+                                 alt="Radio Listener Experience Visualization"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">RADIO LISTENER EXPERIENCE</h4>
+                        <p class="project-card-description">Interactive radio audience visualization and geographical data presentation.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">Web Dev</span>
+                            <span class="meta-tech">JavaScript • D3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brand Identity Explorations -->
+                <div class="project-card" data-category="design">
+                    <div class="project-number">#04</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1598305307374-686c8785f2c8?w=600&h=400&fit=crop&q=80"
+                                 alt="Brand Identity Explorations"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">BRAND IDENTITY EXPLORATIONS</h4>
+                        <p class="project-card-description">Logo design, branding, typography, and visual identity development.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">Design</span>
+                            <span class="meta-tech">Photoshop • Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Campaign Graphics -->
+                <div class="project-card" data-category="design">
+                    <div class="project-number">#05</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=900&h=700&fit=crop&auto=format&q=88"
+                                 alt="Digital Campaign Graphics"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">DIGITAL CAMPAIGN GRAPHICS</h4>
+                        <p class="project-card-description">Posters, promotional graphics, and digital communication assets.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">Design</span>
+                            <span class="meta-tech">Photoshop • InDesign</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Production -->
+                <div class="project-card" data-category="media">
+                    <div class="project-number">#06</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1528482949212-794b3d39a2a6?w=600&h=400&fit=crop&q=80"
+                                 alt="Video Production Work"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">VIDEO PRODUCTION</h4>
+                        <p class="project-card-description">Video editing and promotional media for digital campaigns.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">Media</span>
+                            <span class="meta-tech">Premiere Pro • After Effects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Product Experiments -->
+                <div class="project-card" data-category="3d">
+                    <div class="project-number">#07</div>
+                    <div class="project-card-content">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518489594574-6e23e56a59ba?w=600&h=400&fit=crop&q=80"
+                                 alt="3D Product Experiments"
+                                 class="project-thumbnail"
+                                 loading="lazy">
+                        </div>
+                        <h4 class="project-card-title">3D PRODUCT EXPERIMENTS</h4>
+                        <p class="project-card-description">3D modelling, product concepts, and visualization prototypes.</p>
+                        <div class="project-meta">
+                            <span class="meta-category">3D</span>
+                            <span class="meta-tech">SelfCAD • Blender</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEVELOPMENT SECTION -->
+    <section id="development" class="development-section">
+        <div class="section-background dev-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">THINK IT.</span>
+                <span class="title-line">DESIGN IT.</span>
+                <span class="title-line">BUILD IT.</span>
+            </h2>
+
+            <p class="section-description">
+                Crafting digital solutions through code, design, and creative experimentation.
+            </p>
+
+            <div class="dev-layout">
+                <div class="dev-editor">
+                    <div class="editor-header">
+                        <div class="editor-tabs">
+                            <span class="tab active">index.html</span>
+                            <span class="tab">style.css</span>
+                            <span class="tab">script.js</span>
+                        </div>
+                        <button class="terminal-btn" type="button" id="terminalToggle" aria-controls="terminalContainer" aria-expanded="false" title="Toggle terminal"><i data-lucide="terminal"></i><span>Terminal</span></button>
+                    </div>
+                    <div class="code-editor" id="codeEditor">
+                        <pre class="code-line"><span class="token-tag">&lt;</span>header<span class="token-attr">class</span><span class="token-operator">=</span><span class="token-string">"site-header"</span><span class="token-tag">&gt;</span>
+    <span class="token-comment">&lt;!-- Header Content --&gt;</span>
+    <nav><span class="token-tag">&lt;</span>a<span class="token-attr">href</span><span class="token-operator">=</span><span class="token-string">"#"</span><span class="token-tag">&gt;</span>Home<span class="token-tag">&lt;/</span>a<span class="token-tag">&gt;</span>
+<span class="token-tag">&lt;/</span>header<span class="token-tag">&gt;</span></pre>
+                        <pre class="code-line"><span class="token-tag">&lt;</span>section<span class="token-attr">class</span><span class="token-operator">=</span><span class="token-string">".hero-section"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;</span>h1<span class="token-tag">&gt;</span><span class="token-tag">&lt;/</span>h1<span class="token-tag">&gt;</span>
+<span class="token-tag">&lt;/</span>section<span class="token-tag">&gt;</span></pre>
+                        <pre class="code-line">.hero-section {\n     display: flex;\n    align-items: center;\n    justify-content: center;\n}</pre>
+                    </div>
+                </div>
+
+                <div class="dev-preview">
+                    <div class="preview-header">
+                        <div class="preview-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                    </div>
+                    <div class="mockup-container">
+                        <img src="https://images.unsplash.com/photo-1542831371-d5355c3f9a3c?w=800&h=600&fit=crop&q=80"
+                             alt="Website Preview Mockup"
+                             class="mockup-image"
+                             loading="lazy">
+                        <div class="mockup-device"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dev-terminal-container" id="terminalContainer">
+                <div class="terminal-header"><div class="terminal-window-dots"><i></i><i></i><i></i></div><span><i data-lucide="terminal-square"></i> michael@portfolio — zsh</span><button type="button" class="terminal-clear" id="terminalClear" aria-label="Clear terminal"><i data-lucide="eraser"></i></button></div>
+                <div class="terminal-output" id="terminalOutput">
+                    <div class="terminal-line">$ <span class="terminal-text">Welcome to Development Terminal</span></div>
+                    <div class="terminal-line">$ <span class="terminal-text">Type 'help' for available commands</span></div>
+                </div>
+                <div class="terminal-input-area">
+                    <span class="terminal-prompt">$</span>
+                    <input type="text" id="terminalInput" placeholder="Try: help, about, skills, projects, contact" autocomplete="off" aria-label="Terminal command">
+                    <button type="button" id="terminalRun" aria-label="Run command"><i data-lucide="arrow-up"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GRAPHIC DESIGN STUDIO SECTION -->
+    <section id="design" class="design-section">
+        <div class="section-background design-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">DESIGNING</span>
+                <span class="title-line">VISUAL IMPACT.</span>
+            </h2>
+
+            <p class="section-description">
+                Crafting visual identities and compelling design solutions.
+            </p>
+
+            <!-- Category Filters -->
+            <div class="design-filters">
+                <button class="design-filter-btn active" data-filter="all">ALL</button>
+                <button class="design-filter-btn" data-filter="branding">BRANDING</button>
+                <button class="design-filter-btn" data-filter="logo">LOGOS</button>
+                <button class="design-filter-btn" data-filter="posters">POSTERS</button>
+                <button class="design-filter-btn" data-filter="thumbnails">THUMBNAILS</button>
+            </div>
+
+            <!-- Design Gallery -->
+            <div class="design-gallery">
+                <!-- Editable Project Entry 1 - Branding -->
+                <div class="design-item" data-category="branding">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1542831371-d5355c3f9a3c?w=800&h=600&fit=crop&q=80"
+                             alt="Branding Design Project - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1542831371-d5355c3f9a3c?w=800&h=600&fit=crop&q=80">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">BRANDING PROJECT</h3>
+                        <p class="design-desc">Visual identity development with color palette and typography system.</p>
+                        <div class="design-tags">
+                            <span class="tag">Branding</span>
+                            <span class="tag">Identity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Project Entry 2 - Logo -->
+                <div class="design-item" data-category="logo">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1598305307374-686c8785f2c8?w=600&h=800&fit=crop&q=80"
+                             alt="Logo Design Project - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1598305307374-686c8785f2c8?w=600&h=800&fit=crop&q=80">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">LOGO DESIGN</h3>
+                        <p class="design-desc">Brand logo concept with geometric precision and memorable mark.</p>
+                        <div class="design-tags">
+                            <span class="tag">Logo</span>
+                            <span class="tag">Branding</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Project Entry 3 - Poster -->
+                <div class="design-item" data-category="posters">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=900&h=1100&fit=crop&auto=format&q=88"
+                             alt="Poster Design Project - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=900&h=1100&fit=crop&auto=format&q=88">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">EVENT POSTER</h3>
+                        <p class="design-desc">Promotional poster with dynamic composition and bold typography.</p>
+                        <div class="design-tags">
+                            <span class="tag">Poster</span>
+                            <span class="tag">Print</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Project Entry 4 - Thumbnail -->
+                <div class="design-item" data-category="thumbnails">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1600180758644-8d37bd86a5d0?w=600&h=800&fit=crop&q=80"
+                             alt="Thumbnail Design Project - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1600180758644-8d37bd86a5d0?w=600&h=800&fit=crop&q=80">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">YOUTUBE THUMBNAILS</h3>
+                        <p class="design-desc">Click-worthy thumbnail designs for digital content strategy.</p>
+                        <div class="design-tags">
+                            <span class="tag">Thumbnails</span>
+                            <span class="tag">Digital</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Project Entry 5 - Social Media -->
+                <div class="design-item" data-category="all">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1515162348055-693a6579ba7c?w=600&h=800&fit=crop&q=80"
+                             alt="Social Media Graphics - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1515162348055-693a6579ba7c?w=600&h=800&fit=crop&q=80">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">SOCIAL MEDIA GRAPHICS</h3>
+                        <p class="design-desc">Cohesive visual content for social platforms and campaigns.</p>
+                        <div class="design-tags">
+                            <span class="tag">Social</span>
+                            <span class="tag">Graphics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Project Entry 6 - Promotional -->
+                <div class="design-item" data-category="all">
+                    <div class="design-image-container">
+                        <img src="https://images.unsplash.com/photo-1528482949212-794b3d39a2a6?w=600&h=800&fit=crop&q=80"
+                             alt="Promotional Graphics - Replace with your actual work"
+                             class="design-image"
+                             loading="lazy"
+                             data-original-src="https://images.unsplash.com/photo-1528482949212-794b3d39a2a6?w=600&h=800&fit=crop&q=80">
+                        <div class="design-glow"></div>
+                    </div>
+                    <div class="design-info">
+                        <h3 class="design-title">PROMOTIONAL GRAPHICS</h3>
+                        <p class="design-desc">Campaign visuals and marketing materials with strong impact.</p>
+                        <div class="design-tags">
+                            <span class="tag">Promotional</span>
+                            <span class="tag">Campaign</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIGITAL MEDIA SECTION -->
+    <section id="media" class="media-section">
+        <div class="section-background media-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">MOTION.</span>
+                <span class="title-line">STORY.</span>
+                <span class="title-line">CREATIVITY.</span>
+            </h2>
+
+            <p class="section-description">
+                Crafting motion and stories through visual media.
+            </p>
+
+            <!-- Media Gallery -->
+            <div class="media-gallery">
+                <!-- Media Item 1 -->
+                <div class="media-item">
+                    <div class="media-video-container">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop&q=80"
+                             alt="Video Production Preview"
+                             class="media-thumbnail"
+                             loading="lazy">
+                        <div class="media-overlay">
+                            <div class="play-icon">
+                                <span class="icon-play"></span>
+                            </div>
+                            <div class="media-info">
+                                <h3 class="media-title">VIDEO PRODUCTION</h3>
+                                <p class="media-desc">Promotional videos and content production.</p>
+                                <div class="media-tech">Premiere Pro • After Effects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Item 2 -->
+                <div class="media-item">
+                    <div class="media-video-container">
+                        <img src="https://images.unsplash.com/photo-1528482949212-794b3d39a2a6?w=800&h=600&fit=crop&q=80"
+                             alt="Motion Graphics Preview"
+                             class="media-thumbnail"
+                             loading="lazy">
+                        <div class="media-overlay">
+                            <div class="play-icon">
+                                <span class="icon-play"></span>
+                            </div>
+                            <div class="media-info">
+                                <h3 class="media-title">MOTION GRAPHICS</h3>
+                                <p class="media-desc">Animated visual concepts and motion design.</p>
+                                <div class="media-tech">After Effects • Cinema 4D</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Item 3 -->
+                <div class="media-item">
+                    <div class="media-video-container">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop&q=80"
+                             alt="Content Production Preview"
+                             class="media-thumbnail"
+                             loading="lazy">
+                        <div class="media-overlay">
+                            <div class="play-icon">
+                                <span class="icon-play"></span>
+                            </div>
+                            <div class="media-info">
+                                <h3 class="media-title">CONTENT PRODUCTION</h3>
+                                <p class="media-desc">End-to-end digital content creation workflow.</p>
+                                <div class="media-tech">Premiere Pro • Photoshop</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Upload Area (for future use) -->
+            <div class="media-upload-section">
+                <h3 class="upload-title">VIDEO PROJECTS</h3>
+                <div class="video-grid">
+                    <div class="video-placeholder" data-video-url="">
+                        <div class="video-placeholder-content">
+                            <span class="video-icon">🎬</span>
+                            <span class="video-label">Video 1 - Replace with actual URL</span>
+                        </div>
+                    </div>
+                    <div class="video-placeholder" data-video-url="">
+                        <div class="video-placeholder-content">
+                            <span class="video-icon">🎬</span>
+                            <span class="video-label">Video 2 - Replace with actual URL</span>
+                        </div>
+                    </div>
+                    <div class="video-placeholder" data-video-url="">
+                        <div class="video-placeholder-content">
+                            <span class="video-icon">🎬</span>
+                            <span class="video-label">Video 3 - Replace with actual URL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CREATIVE LAB SECTION -->
+    <section id="creative-lab" class="creative-lab-section">
+        <div class="section-background creative-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">EXPLORING</span>
+                <span class="title-line">BEYOND LIMITS.</span>
+            </h2>
+
+            <p class="section-description">
+                Pushing creative boundaries through experimental technology and 3D innovation.
+            </p>
+
+            <!-- Three.js 3D Canvas -->
+            <div class="creative-3d-container">
+                <div class="creative-3d-canvas" id="creativeCanvas"></div>
+                <div class="floating-objects">
+                    <div class="floating-object obj-1" data-type="sphere"></div>
+                    <div class="floating-object obj-2" data-type="torus"></div>
+                    <div class="floating-object obj-3" data-type="cylinder"></div>
+                </div>
+            </div>
+
+            <!-- Creative Lab Gallery -->
+            <div class="creative-gallery">
+                <!-- 3D Project 1 -->
+                <div class="creative-item" data-category="3d">
+                    <div class="creative-image-container">
+                        <img src="https://images.unsplash.com/photo-1518489594574-6e23e56a59ba?w=600&h=800&fit=crop&q=80"
+                             alt="3D Product Concept"
+                             class="creative-image"
+                             loading="lazy">
+                        <div class="creative-glow"></div>
+                    </div>
+                    <div class="creative-info">
+                        <h3 class="creative-title">3D PRODUCT CONCEPTS</h3>
+                        <p class="creative-desc">Product visualization and rendering experiments.</p>
+                        <div class="creative-tech">SelfCAD • Blender</div>
+                    </div>
+                </div>
+
+                <!-- 3D Project 2 -->
+                <div class="creative-item" data-category="experimental">
+                    <div class="creative-image-container">
+                        <img src="https://images.unsplash.com/photo-1487014679444-977ab3b10f00?w=600&h=800&fit=crop&q=80"
+                             alt="Interactive 3D Experiment"
+                             class="creative-image"
+                             loading="lazy">
+                        <div class="creative-glow"></div>
+                    </div>
+                    <div class="creative-info">
+                        <h3 class="creative-title">CREATIVE CODING</h3>
+                        <p class="creative-desc">Generative art and interactive coding experiments.</p>
+                        <div class="creative-tech">p5.js • Three.js</div>
+                    </div>
+                </div>
+
+                <!-- 3D Project 3 -->
+                <div class="creative-item" data-category="futuristic">
+                    <div class="creative-image-container">
+                        <img src="https://images.unsplash.com/photo-1551432906-5a3e7e6c7f2a?w=600&h=800&fit=crop&q=80"
+                             alt="Futuristic Concept"
+                             class="creative-image"
+                             loading="lazy">
+                        <div class="creative-glow"></div>
+                    </div>
+                    <div class="creative-info">
+                        <h3 class="creative-title">FUTURISTIC CONCEPTS</h3>
+                        <p class="creative-desc">Speculative design and future technology concepts.</p>
+                        <div class="creative-tech">Blender • Substance</div>
+                    </div>
+                </div>
+
+                <!-- 3D Project 4 -->
+                <div class="creative-item" data-category="3d">
+                    <div class="creative-image-container">
+                        <img src="https://images.unsplash.com/photo-1486120271925-9a4021e5b5c2?w=600&h=800&fit=crop&q=80"
+                             alt="3D Model Visualization"
+                             class="creative-image"
+                             loading="lazy">
+                        <div class="creative-glow"></div>
+                    </div>
+                    <div class="creative-info">
+                        <h3 class="creative-title">MODEL VISUALIZATION</h3>
+                        <p class="creative-desc">Detailed 3D model rendering and presentation.</p>
+                        <div class="creative-tech">SelfCAD • KeyShot</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experimental Technologies -->
+            <div class="tech-showcase">
+                <h3 class="tech-title">EXPERIMENTAL TECHNOLOGIES</h3>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <span class="tech-icon">🔺</span>
+                        <span class="tech-name">SelfCAD</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-icon">🧪</span>
+                        <span class="tech-name">Generative Design</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-icon">🚀</span>
+                        <span class="tech-name">AR/VR Concepts</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-icon">⚡</span>
+                        <span class="tech-name">Creative Coding</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL JOURNEY SECTION -->
+    <section id="journey" class="journey-section">
+        <div class="section-background journey-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">A JOURNEY OF</span>
+                <span class="title-line">CREATIVITY AND CODE.</span>
+            </h2>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item" data-year="2018">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-year">2018 → 2020</h3>
+                        <h4 class="timeline-event">Technology Exploration</h4>
+                        <p class="timeline-description">Beginning journey in web development, HTML, CSS, and JavaScript fundamentals. Exploring creative technology and digital production.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2020">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-year">2020 → 2022</h3>
+                        <h4 class="timeline-event">Web Development Focus</h4>
+                        <p class="timeline-description">Building practical web projects, learning PHP, SQL, and database-driven applications. Developing WordPress websites.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2022">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-year">2022 → 2023</h3>
+                        <h4 class="timeline-event">Graphic Design Development</h4>
+                        <p class="timeline-description">Exploring visual design, logo creation, branding, poster design, and digital content production.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2023">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-year">2023 → 2024</h3>
+                        <h4 class="timeline-event">Digital Media & Video</h4>
+                        <p class="timeline-description">Mastering Premiere Pro and After Effects. Creating promotional videos and motion graphics content.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-year">2024 → Present</h3>
+                        <h4 class="timeline-event">Creative Technology & 3D</h4>
+                        <p class="timeline-description">Exploring 3D modeling with SelfCAD, product visualization, and creative coding experiments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section">
+        <div class="section-background services-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">WHAT I CAN</span>
+                <span class="title-line">CREATE WITH YOU.</span>
+            </h2>
+
+            <div class="services-grid">
+                <!-- Web Development Service -->
+                <div class="service-item" data-service="web">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1542831371-d5355c3f9a3c?w=600&h=400&fit=crop&q=80"
+                             alt="Web Development Service"
+                             class="service-image">
+                        <div class="service-glow"></div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">WEB DEVELOPMENT</h3>
+                        <ul class="service-features">
+                            <li>Business websites and landing pages</li>
+                            <li>Responsive website design</li>
+                            <li>WordPress development</li>
+                            <li>Interactive web experiences</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graphic Design Service -->
+                <div class="service-item" data-service="design">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1598305307374-686c8785f2c8?w=600&h=400&fit=crop&q=80"
+                             alt="Graphic Design Service"
+                             class="service-image">
+                        <div class="service-glow"></div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">GRAPHIC DESIGN</h3>
+                        <ul class="service-features">
+                            <li>Logo and brand identity</li>
+                            <li>Poster and print design</li>
+                            <li>Social media graphics</li>
+                            <li>Promotional artwork</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span class="tech-badge">Photoshop</span>
+                            <span class="tech-badge">Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Media Service -->
+                <div class="service-item" data-service="media">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1528482949212-794b3d39a2a6?w=600&h=400&fit=crop&q=80"
+                             alt="Digital Media Service"
+                             class="service-image">
+                        <div class="service-glow"></div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">DIGITAL MEDIA</h3>
+                        <ul class="service-features">
+                            <li>Video editing and post-production</li>
+                            <li>Motion graphics and animation</li>
+                            <li>Content production</li>
+                            <li>Visual storytelling</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span class="tech-badge">Premiere Pro</span>
+                            <span class="tech-badge">After Effects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative Technology Service -->
+                <div class="service-item" data-service="3d">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1518489594574-6e23e56a59ba?w=600&h=400&fit=crop&q=80"
+                             alt="Creative Technology Service"
+                             class="service-image">
+                        <div class="service-glow"></div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-title">CREATIVE TECHNOLOGY</h3>
+                        <ul class="service-features">
+                            <li>3D modeling and visualization</li>
+                            <li>Product design concepts</li>
+                            <li>Creative coding experiments</li>
+                            <li>Interactive experiences</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span class="tech-badge">SelfCAD</span>
+                            <span class="tech-badge">Blender</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & CONNECT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="section-background contact-bg"></div>
+
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-line">LET'S</span>
+                <span class="title-line">CONNECT.</span>
+            </h2>
+
+            <p class="section-description">
+                Have a project, an idea, or an interesting creative challenge? I'd love to hear about it.
+            </p>
+
+            <!-- Contact Information -->
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">LOCATION</span>
+                        <span class="contact-value">Nairobi, Kenya</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">EMAIL</span>
+                        <a href="mailto:hello@michaelkarina.com" class="contact-link">hello@michaelkarina.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">AVAILABILITY</span>
+                        <span class="contact-value">Available for new collaborations</span>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-links-section">
+                        <h3 class="social-title">CONNECT</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/MichaelKarina" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                                <span data-lucide="github"></span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/michael-karina" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                                <span data-lucide="linkedin"></span>
+                            </a>
+                            <a href="https://www.behance.net/michaelkarina" target="_blank" rel="noopener noreferrer" class="social-link" title="Behance">
+                                <span data-lucide="book-open"></span>
+                            </a>
+                            <a href="https://instagram.com/michaelkarina" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+                                <span data-lucide="instagram"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="" disabled selected>Project Category</option>
+                                <option value="web">Web Development</option>
+                                <option value="design">Graphic Design</option>
+                                <option value="media">Digital Media</option>
+                                <option value="3d">Creative Technology</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Quick Links Section -->
+            <div class="quick-links-section">
+                <h3 class="quick-links-title">PROJECTS & RESOURCES</h3>
+                <div class="quick-links-grid">
+                    <a href="https://github.com/MichaelKarina" target="_blank" rel="noopener noreferrer" class="quick-link">
+                        <span class="link-icon" data-lucide="github"></span>
+                        <span class="link-text">GitHub Projects</span>
+                        <span class="link-arrow" data-lucide="chevron-right"></span>
+                    </a>
+                    <a href="https://www.behance.net/michaelkarina" target="_blank" rel="noopener noreferrer" class="quick-link">
+                        <span class="link-icon" data-lucide="book-open"></span>
+                        <span class="link-text">Behance Portfolio</span>
+                        <span class="link-arrow" data-lucide="chevron-right"></span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/michael-karina" target="_blank" rel="noopener noreferrer" class="quick-link">
+                        <span class="link-icon" data-lucide="linkedin"></span>
+                        <span class="link-text">LinkedIn Profile</span>
+                        <span class="link-arrow" data-lucide="chevron-right"></span>
+                    </a>
+                    <a href="mailto:hello@michaelkarina.com" class="quick-link">
+                        <span class="link-icon" data-lucide="mail"></span>
+                        <span class="link-text">Email Me</span>
+                        <span class="link-arrow" data-lucide="chevron-right"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">MK</span>
+                <span class="footer-title">CREATIVE DEVELOPER &amp; DIGITAL DESIGNER</span>
+            </div>
+            <div class="footer-location">
+                <span class="location-icon">📍</span>
+                <span>Nairobi, Kenya</span>
+            </div>
+            <div class="footer-copyright">
+                <span id="copyrightYear"></span> Michael Karina. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/assets.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
